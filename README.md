@@ -124,7 +124,7 @@ npm run dev
 
 ## 📊 Status Atual do Desenvolvimento
 
-O projeto segue o **Modelo Incremental** e encontra-se com o **MVP funcional concluído**, integrando front-end React, API REST Spring Boot e banco relacional PostgreSQL (Supabase):
+O projeto é conduzido utilizando o framework **Scrum**, organizado em **Sprints** iterativas com priorização contínua do **Product Backlog**, definição de **Sprint Backlog** e validação dos entregáveis ao final de cada ciclo (*Sprint Review*). Atualmente, o **MVP funcional (Incremento do Produto)** está concluído, com as histórias de maior valor de negócio entregues e integradas de ponta a ponta (**React + Spring Boot + PostgreSQL/Supabase**):
 
-- **Implementado:** Cadastro e login com criptografia BCrypt, cadastro/listagem de veículos, publicação/busca de anúncios, solicitação e aprovação/recusa de reservas com validação de disponibilidade, pagamento simulado, vistorias de retirada e devolução, avaliações pós-locação e registro de denúncias.
-- **Em evolução / Próximos incrementos:** Upload múltiplo de arquivos de fotos em disco, calendário visual interativo de bloqueios, filtros combinados avançados, painel administrativo de moderação, expiração automática de reservas pendentes em 48 horas e exportação de relatórios em CSV.
+- **Concluído nas Sprints anteriores (*Done*):** cadastro e autenticação com criptografia **BCrypt**, gestão de veículos e anúncios, busca de disponibilidade, solicitação e aprovação de reservas, pagamento simulado, vistorias de retirada e devolução, avaliações mútuas e registro de denúncias.
+- **Priorizado no Product Backlog (próximas Sprints):** painel administrativo completo de moderação, exportação de relatórios em CSV, expiração automática de reservas pendentes após 48 horas e upload múltiplo de fotos em disco.
