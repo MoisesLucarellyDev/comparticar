@@ -1,0 +1,6 @@
+package com.comparticar.api.model.enums;
+
+public enum Cambio {
+    MANUAL,
+    AUTOMATICO
+}

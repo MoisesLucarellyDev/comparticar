@@ -1,0 +1,4 @@
+spring.datasource.url=jdbc:postgresql://SEU_HOST_POOLER.pooler.supabase.com:5432/postgres?sslmode=require
+spring.datasource.username=postgres.SEU_PROJETO
+spring.datasource.password=SUA_SENHA
+spring.jpa.hibernate.ddl-auto=update
